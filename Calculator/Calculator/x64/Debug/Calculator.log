@@ -1,0 +1,22 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(538,5): warning MSB8028: промежуточный каталог (x64\Debug\) содержит файлы, которые используются совместно с другим проектом (Calculator.vcxproj).  Это может привести к ошибкам очистки и перестроения.
+  Calculator.cpp
+C:\Users\daria\Desktop\С++\Calculator\Calculator\Calculator.h(516,49): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+  (компиляция исходного файла "Calculator.cpp")
+  
+C:\Users\daria\Desktop\С++\Calculator\Calculator\Calculator.h(525,15): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+  (компиляция исходного файла "Calculator.cpp")
+  
+C:\Users\daria\Desktop\С++\Calculator\Calculator\Calculator.h(541,18): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+  (компиляция исходного файла "Calculator.cpp")
+  
+C:\Users\daria\Desktop\С++\Calculator\Calculator\Calculator.h(561,39): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+  (компиляция исходного файла "Calculator.cpp")
+  
+C:\Users\daria\Desktop\С++\Calculator\Calculator\Calculator.h(567,12): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+  (компиляция исходного файла "Calculator.cpp")
+  
+C:\Users\daria\Desktop\С++\Calculator\Calculator\Calculator.h(573,45): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+  (компиляция исходного файла "Calculator.cpp")
+  
+  Calculator.obj : обнаружен модуль MSIL; для MSIL последовательная компоновка отключена; выполняется полная компоновка
+  Calculator.vcxproj -> C:\Users\daria\Desktop\С++\Calculator\x64\Debug\PurpleCalculator.exe
